@@ -5,9 +5,9 @@ use App\Http\Controllers\AulaController;
 use App\Http\Controllers\ProfesorController;
 
 // Redirigir la raíz '/' a la lista de aulas
-Route::get('/', function () {
-    return redirect()->route('aulas.index');
-});
+Route::get('/', [AulaController::class, 'index'])->name('aulas.index');
+
+Route::get('/grafico', [AulaController::class, 'grafico'])->name('aulas.grafico');
 
 // Rutas REST completas para aulas
 Route::resource('aulas', AulaController::class);

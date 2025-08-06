@@ -13,5 +13,5 @@
         <button type="submit" class="btn btn-primary">Guardar</button>
     </form>
 
-    <a href="{{ route('aulas.index') }}" class="btn btn-secondary">Volver al inicio</a>
+    
 @endsection

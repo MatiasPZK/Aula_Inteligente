@@ -22,5 +22,7 @@
     <p>No hay aulas cargadas.</p>
 @endif
 
+<a href="{{ route('aulas.grafico') }}" class="btn btn-primary mt-3">Ver Gráfico</a>
+
 <a href="{{ route('aulas.create') }}" class="btn btn-primary mt-3">Crear Nueva Aula</a>
 @endsection

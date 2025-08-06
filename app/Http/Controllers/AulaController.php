@@ -80,4 +80,10 @@ class AulaController extends Controller
         $aula->delete();
         return redirect()->route('aulas.index')->with('success', 'Aula eliminada correctamente');
     }
+
+    public function grafico()
+    {
+        $aulas = \App\Models\Aula::all();
+        return view('aulas.grafico', compact('aulas'));
+    }
 }
